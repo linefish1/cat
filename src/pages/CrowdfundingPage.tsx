@@ -14,6 +14,7 @@ export default function CrowdfundingPage() {
   return (
     <div className="min-h-screen bg-white pb-20">
       <PageHeader showBackButton={true} />
+      <CategoryNav />
 
 
       {/* Main Content */}

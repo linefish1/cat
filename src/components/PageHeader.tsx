@@ -13,10 +13,10 @@ export default function PageHeader({ showBackButton = false }: PageHeaderProps) 
   return (
     <header className="sticky top-0 z-40 bg-white border-b border-zinc-100 flex flex-col">
       <div className="px-4 py-3 flex items-center justify-between">
-        <Link to="/" className="flex items-center gap-2">
+        <div className="flex items-center gap-2">
           <img src="https://placehold.co/40x40?text=LOGO" className="w-8 h-8 rounded-full" alt="Logo" />
           <h1 className="text-xl font-black text-primary-container font-rounded">阿猫阿狗AI3D创造</h1>
-        </Link>
+        </div>
         <div>
           <button className="bg-zinc-100 text-xs font-bold px-3 py-1.5 rounded-full">{t('打开应用', 'Open App')}</button>
         </div>

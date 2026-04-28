@@ -7,6 +7,7 @@ import BottomNavBar from '../components/BottomNavBar';
 import { useNavigate, useParams } from 'react-router-dom';
 import { useState } from 'react';
 import FilterModal from '../components/FilterModal';
+import PageHeader from '../components/PageHeader';
 
 export default function CategoryPage() {
   const { t } = useLanguage();
@@ -40,15 +41,7 @@ export default function CategoryPage() {
     <div className="min-h-screen bg-white pb-20">
       {showFilters && <FilterModal onClose={() => setShowFilters(false)} />}
       {/* Header */}
-      <header className="sticky top-0 z-40 bg-white border-b border-zinc-100 p-4 flex items-center gap-4">
-        <button onClick={() => navigate('/')} className="p-2">
-            <ChevronRight className="w-6 h-6 rotate-180" />
-        </button>
-        <div className="relative flex-grow">
-          <Search className="absolute left-3 top-2.5 w-4 h-4 text-zinc-400" />
-          <input type="text" placeholder={t('搜索...', 'Search...')} className="w-full bg-zinc-100 pl-10 pr-4 py-2 rounded-lg text-sm" />
-        </div>
-      </header>
+      <PageHeader showBackButton={true} />
 
       <CategoryNav />
 
